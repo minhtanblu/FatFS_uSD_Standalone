@@ -1,0 +1,10 @@
+C:/Users/MINHTAN/STM32CubeIDE/workspace_1.18.1/FatFS_uSD_Standalone/Src/stm32h7xx_nucleo_bus.c:74:9:BSP_SPI1_Init	8	static
+C:/Users/MINHTAN/STM32CubeIDE/workspace_1.18.1/FatFS_uSD_Standalone/Src/stm32h7xx_nucleo_bus.c:103:9:BSP_SPI1_DeInit	8	static
+C:/Users/MINHTAN/STM32CubeIDE/workspace_1.18.1/FatFS_uSD_Standalone/Src/stm32h7xx_nucleo_bus.c:123:26:MX_SPI1_Init	16	static
+C:/Users/MINHTAN/STM32CubeIDE/workspace_1.18.1/FatFS_uSD_Standalone/Src/stm32h7xx_nucleo_bus.c:159:9:BSP_SPI1_Send	24	static
+C:/Users/MINHTAN/STM32CubeIDE/workspace_1.18.1/FatFS_uSD_Standalone/Src/stm32h7xx_nucleo_bus.c:177:9:BSP_SPI1_Recv	24	static
+C:/Users/MINHTAN/STM32CubeIDE/workspace_1.18.1/FatFS_uSD_Standalone/Src/stm32h7xx_nucleo_bus.c:196:9:BSP_SPI1_SendRecv	40	static
+C:/Users/MINHTAN/STM32CubeIDE/workspace_1.18.1/FatFS_uSD_Standalone/Src/stm32h7xx_nucleo_bus.c:212:9:BSP_GetTick	8	static
+C:/Users/MINHTAN/STM32CubeIDE/workspace_1.18.1/FatFS_uSD_Standalone/Src/stm32h7xx_nucleo_bus.c:285:13:SPI_MspInit	56	static
+C:/Users/MINHTAN/STM32CubeIDE/workspace_1.18.1/FatFS_uSD_Standalone/Src/stm32h7xx_nucleo_bus.c:324:13:SPI_MspDeInit	40	static
+C:/Users/MINHTAN/STM32CubeIDE/workspace_1.18.1/FatFS_uSD_Standalone/Src/stm32h7xx_nucleo_bus.c:351:17:SPI_GetPrescaler	32	static

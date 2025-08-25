@@ -1,0 +1,6 @@
+C:/Users/MINHTAN/STM32CubeIDE/workspace_1.18.1/FatFS_uSD_Standalone/Drivers/BSP/Adafruit_Shield/adafruit_802.c:70:9:ADAFRUIT_802_JOY_Init	5
+C:/Users/MINHTAN/STM32CubeIDE/workspace_1.18.1/FatFS_uSD_Standalone/Drivers/BSP/Adafruit_Shield/adafruit_802.c:136:9:ADAFRUIT_802_JOY_DeInit	3
+C:/Users/MINHTAN/STM32CubeIDE/workspace_1.18.1/FatFS_uSD_Standalone/Drivers/BSP/Adafruit_Shield/adafruit_802.c:176:9:ADAFRUIT_802_JOY_GetState	15
+C:/Users/MINHTAN/STM32CubeIDE/workspace_1.18.1/FatFS_uSD_Standalone/Drivers/BSP/Adafruit_Shield/adafruit_802.c:237:26:MX_ADAFRUIT_802_ADC_Init	3
+C:/Users/MINHTAN/STM32CubeIDE/workspace_1.18.1/FatFS_uSD_Standalone/Drivers/BSP/Adafruit_Shield/adafruit_802.c:390:13:JOY1_MspInit	1
+C:/Users/MINHTAN/STM32CubeIDE/workspace_1.18.1/FatFS_uSD_Standalone/Drivers/BSP/Adafruit_Shield/adafruit_802.c:436:13:JOY1_MspDeInit	1

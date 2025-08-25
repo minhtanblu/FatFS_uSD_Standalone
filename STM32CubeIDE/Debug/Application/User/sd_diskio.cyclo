@@ -1,0 +1,6 @@
+C:/Users/MINHTAN/STM32CubeIDE/workspace_1.18.1/FatFS_uSD_Standalone/Src/sd_diskio.c:77:16:SD_CheckStatus	2
+C:/Users/MINHTAN/STM32CubeIDE/workspace_1.18.1/FatFS_uSD_Standalone/Src/sd_diskio.c:94:9:SD_initialize	1
+C:/Users/MINHTAN/STM32CubeIDE/workspace_1.18.1/FatFS_uSD_Standalone/Src/sd_diskio.c:115:9:SD_status	1
+C:/Users/MINHTAN/STM32CubeIDE/workspace_1.18.1/FatFS_uSD_Standalone/Src/sd_diskio.c:128:9:SD_read	3
+C:/Users/MINHTAN/STM32CubeIDE/workspace_1.18.1/FatFS_uSD_Standalone/Src/sd_diskio.c:155:9:SD_write	3
+C:/Users/MINHTAN/STM32CubeIDE/workspace_1.18.1/FatFS_uSD_Standalone/Src/sd_diskio.c:182:9:SD_ioctl	6
